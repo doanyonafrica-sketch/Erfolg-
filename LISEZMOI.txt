@@ -1,0 +1,12 @@
+Erfolg Institut · Démo de l’ENT
+================================
+
+1. Décompressez ce dossier.
+2. Double-cliquez sur index.html : la page s’ouvre dans votre navigateur (Chrome, Edge, Firefox, Safari).
+
+Connexion : choisissez « Espace enseignant » ou « Tableau de bord élève », saisissez ce que vous voulez (ou rien) puis cliquez sur « Se connecter ».
+
+À savoir :
+- Aucune installation n’est nécessaire. La police Inter se charge depuis Internet ; sans connexion, une police du système la remplace.
+- C’est une démonstration : les contenus sont des exemples et rien n’est enregistré (tout revient à zéro quand on recharge la page).
+- logo-erfolg-institut.png : l’emblème recadré à partir de votre logo.

@@ -9,4 +9,4 @@ Connexion : choisissez « Espace enseignant » ou « Tableau de bord élève »,
 À savoir :
 - Aucune installation n’est nécessaire. La police Inter se charge depuis Internet ; sans connexion, une police du système la remplace.
 - C’est une démonstration : les contenus sont des exemples et rien n’est enregistré (tout revient à zéro quand on recharge la page).
-- logo-erfolg-institut.png : l’emblème recadré à partir de votre logo.
+- Le dossier assets contient le logo (recadré à partir de votre fichier) et la photo de groupe, allégée pour le web.

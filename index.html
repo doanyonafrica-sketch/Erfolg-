@@ -119,6 +119,21 @@ h1{font-size:32px;letter-spacing:-.025em}
 .wv .wr{animation:wv .6s ease-in-out 4}
 .joy{animation:jmp .45s ease-out 2}.joy .wl{animation:fl .3s ease-in-out 3}.joy .wr{animation:wv .3s ease-in-out 3}
 @media(prefers-reduced-motion:reduce){.wv .wr,.joy,.joy .wl,.joy .wr{animation:none}}
+
+.bub span span{display:inline;animation:none}.gh{visibility:hidden}
+.bub .sr{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;animation:none}
+.bk{transform-box:fill-box;transform-origin:50% 0}.tk .bk{animation:tk .24s ease-in-out infinite}
+@keyframes tk{50%{transform:scaleY(1.2)}}
+.zz .lid,.lol .lid{animation:none;transform:scaleY(1)}
+.zz{transform-origin:50% 96%;animation:zb 2.6s ease-in-out infinite}@keyframes zb{50%{transform:scale(1.03)}}
+.jp{animation:jmp .35s ease-out}
+.lol{transform-origin:50% 96%;animation:sh .18s linear 8}@keyframes sh{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){.tk .bk,.zz,.jp,.lol{animation:none}}
+
+.eg{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}.eg.held{cursor:grabbing}
+.held .wl,.fall .wl{animation:fl .2s ease-in-out infinite}.held .wr,.fall .wr{animation:wv .2s ease-in-out infinite}
+.fly .wl{animation:fl .22s ease-in-out infinite}.fly .wr{animation:wv .22s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.held .wl,.held .wr,.fall .wl,.fall .wr,.fly .wl,.fly .wr{animation:none}}
 </style>
 </head>
 <body>
@@ -137,10 +152,10 @@ h1{font-size:32px;letter-spacing:-.025em}
 <path d="M48 44q12-9 26-2M112 44q-12-9-26-2" fill="none" stroke="#4A2B1A" stroke-width="4" stroke-linecap="round"/>
 <g><circle class="ew" cx="62" cy="60" r="13" fill="#fff" stroke="#4A2B1A" stroke-width="2.5"/><g class="pp pl"><circle cx="62" cy="60" r="7" fill="#1B1011"/><circle cx="64.5" cy="57" r="2.4" fill="#fff"/></g><path class="sp" d="M62 60a1.5 1.5 0 0 1 3 0a3 3 0 0 1-6 0a4.5 4.5 0 0 1 9 0a6 6 0 0 1-12 0a7.5 7.5 0 0 1 15 0" fill="none" stroke="#1B1011" stroke-width="1.8" stroke-linecap="round"/><circle class="lid" cx="62" cy="60" r="13.5" fill="#FFF6EA"/></g>
 <g><circle class="ew" cx="98" cy="60" r="13" fill="#fff" stroke="#4A2B1A" stroke-width="2.5"/><g class="pp pr"><circle cx="98" cy="60" r="7" fill="#1B1011"/><circle cx="100.5" cy="57" r="2.4" fill="#fff"/></g><path class="sp" d="M98 60a1.5 1.5 0 0 1 3 0a3 3 0 0 1-6 0a4.5 4.5 0 0 1 9 0a6 6 0 0 1-12 0a7.5 7.5 0 0 1 15 0" fill="none" stroke="#1B1011" stroke-width="1.8" stroke-linecap="round"/><circle class="lid lr" cx="98" cy="60" r="13.5" fill="#FFF6EA"/></g>
-<path class="tn" d="M73 88q7 24 14 0z" fill="#FF6B81" stroke="#D94A63" stroke-width="1.5"/><path d="M68 74q12-7 24 0q-1 14-12 20q-11-6-12-20z" fill="#F5B921" stroke="#D9970F" stroke-width="2" stroke-linejoin="round"/><path d="M80 80v8" stroke="#D9970F" stroke-width="2" stroke-linecap="round"/>
+<path class="tn" d="M73 88q7 24 14 0z" fill="#FF6B81" stroke="#D94A63" stroke-width="1.5"/><g class="bk"><path d="M68 74q12-7 24 0q-1 14-12 20q-11-6-12-20z" fill="#F5B921" stroke="#D9970F" stroke-width="2" stroke-linejoin="round"/><path d="M80 80v8" stroke="#D9970F" stroke-width="2" stroke-linecap="round"/></g>
 <g class="wg wl"><ellipse rx="16" ry="24" fill="#6B3F24"/><ellipse rx="9" ry="17" cy="3" fill="#80502F"/></g>
 <g class="wg wr"><ellipse rx="16" ry="24" fill="#6B3F24"/><ellipse rx="9" ry="17" cy="3" fill="#80502F"/></g>
-</svg><div class="bub" role="status" aria-live="polite"><b>Adler</b><span id="bt"></span></div></div><div class="lc"><form id="lf" class="f" novalidate>
+</svg><div class="bub"><b>Adler</b><span id="bt" aria-hidden="true"><span id="t1"></span><span id="t2" class="gh"></span></span><span id="sr" class="sr" role="status" aria-live="polite"></span></div></div><div class="lc"><form id="lf" class="f" novalidate>
 <div><h2 style="font-size:28px;margin:0">Connexion</h2><p class="sub" style="margin:6px 0 0">Accédez à votre espace Erfolg Institut.</p></div>
 <fieldset class="ty"><legend>Type de connexion</legend><label class="op"><input type="radio" name="ty" value="0" checked><span><svg class="ic" aria-hidden="true"><use href="#i-t"/></svg>Espace enseignant</span></label><label class="op"><input type="radio" name="ty" value="1"><span><svg class="ic" aria-hidden="true"><use href="#i-s"/></svg>Tableau de bord élève</span></label></fieldset>
 <div><label for="em">E-mail</label><div class="in"><svg class="ic" aria-hidden="true"><use href="#i-m"/></svg><input id="em" class="fl" type="email" autocomplete="username" placeholder="prenom.nom@exemple.com"></div></div>
@@ -191,48 +206,91 @@ document.addEventListener('change',e=>{if(e.target.id=='fi'&&e.target.files[0])$
 </script>
 <script>
 (()=>{
-const $=s=>document.querySelector(s),eg=$('#eg'),bt=$('#bt'),em=$('#em'),pw=$('#pw'),lg=$('#lg'),R=a=>a[Math.floor(Math.random()*a.length)];
-const H=new Date().getHours(),P=H<5?'n':H<12?'m':H<14?'d':H<18?'a':H<22?'s':'n';
+const $=s=>document.querySelector(s),eg=$('#eg'),t1=$('#t1'),t2=$('#t2'),sr=$('#sr'),em=$('#em'),pw=$('#pw'),lg=$('#lg'),se=$('#se'),th=$('#th'),de=document.documentElement;
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,H=new Date().getHours(),P=H<5?'n':H<12?'m':H<14?'d':H<18?'a':H<22?'s':'n';
+const bag={},R=a=>{const k=a.join('|');let b=bag[k];if(!b||!b.length)b=bag[k]=[...a].sort(()=>Math.random()-.5);return b.pop()};
 const hello={
-m:['Bonne matinée ! ☀️','Bonjour toi ! Bien dormi ?','Debout ! Un peu d’allemand pour bien commencer ?','Guten Morgen ! C’est parti pour une belle journée 🌅'],
-d:['Bon midi ! 🍽️ Mange bien, on révise après.','C’est l’heure de la pause… et d’un petit exercice ?','Bon appétit ! Le vocabulaire digère très bien 😄'],
-a:['Bon après-midi ! 📚','Un petit exercice avant le goûter ?','Guten Tag ! Il reste du temps pour réviser.'],
-s:['Bonsoir ! 🌙 Une dernière révision ?','Bonne soirée ! Le datif t’attend 😉','Gute Nacht… mais pas avant ton exercice !'],
-n:['Encore debout ? 🦉 Moi, je ne dors jamais !','Les nuits courtes, ce n’est pas top pour le vocabulaire…','Il est tard… connecte-toi vite, puis dodo !']};
-const back=['Te revoilà ! 🥰','Content de te revoir !','Tu m’as manqué, tu sais !','Ah, te revoilà enfin ! 🎉','Re-bonjour toi ! 😊'];
-const todo=['Tu as des exercices à rendre cette semaine 📝','N’oublie pas : prochain cours mardi à 18 h','Mot du jour : « die Schule » = l’école','Psst… pense à réviser le datif !','Et si tu faisais ton quiz aujourd’hui ?','« Guten Tag » veut dire bonjour 🇩🇪','Dépose ton travail avant vendredi 18 h !','Nouveau cours en ligne : les verbes séparables 📘','Dix minutes d’allemand par jour, ça change tout 💪','Mot du jour : « das Buch » = le livre'];
-let seen=0;try{seen=+localStorage.getItem('ei_v')||0}catch(e){}
-let busy=0,mx=innerWidth/2,my=innerHeight/2,q=seen?2:0;
+m:['Bonne matinée{n} ! ☀️','Bonjour{n} ! Bien dormi ?','Guten Morgen! (Bonjour !) 🌅','Debout{n} ! Un peu d’allemand pour bien commencer ?','Le soleil est levé, et toi aussi ! ☕'],
+d:['Bon midi{n} ! 🍽️ Mange bien, on révise après.','Guten Appetit! (Bon appétit !) 😋','Une petite pause… et un petit exercice ?','Bon appétit ! Le vocabulaire digère très bien 😄'],
+a:['Bon après-midi{n} ! 📚','Guten Tag! (Bonjour !) 👋','Un petit exercice avant le goûter ?','Il reste plein de temps pour réviser !'],
+s:['Bonsoir{n} ! 🌙 Une dernière révision ?','Guten Abend! (Bonsoir !) ✨','Bonne soirée ! Le datif t’attend 😉','Une petite révision avant la nuit ?'],
+n:['Encore debout ? 🌙 Moi, je ne dors jamais !','Il est tard{n}… connecte-toi vite, puis dodo !','Gute Nacht! (Bonne nuit !) Mais pas avant ton exercice 😴','Les nuits courtes, ce n’est pas top pour le vocabulaire…']};
+const back=['Te revoilà{n} ! 🥰','Content de te revoir{n} !','Tu m’as manqué, tu sais !','Ah, te revoilà enfin ! 🎉','Re-bonjour{n} ! 😊','Willkommen zurück! (Bon retour !) 🥰'];
+const todo=['Tu as des exercices à rendre cette semaine 📝','N’oublie pas : prochain cours mardi à 18 h','Mot du jour : « die Schule » = l’école','Psst… pense à réviser le datif !','Et si tu faisais ton quiz aujourd’hui ?','« Guten Tag » veut dire bonjour 🇩🇪','Dépose ton travail avant vendredi 18 h !','Nouveau cours en ligne : les verbes séparables 📘','Dix minutes d’allemand par jour, ça change tout 💪','Mot du jour : « das Buch » = le livre','Mot du jour : « der Freund » = l’ami','« Danke » = merci, « Bitte » = s’il te plaît 😊'];
+const DJ={1:'Lundi ! Nouvelle semaine, nouveaux mots à apprendre 📖',2:'C’est mardi : cours à 18 h ce soir ! 🎓',3:'Mercredi : le milieu de la semaine, courage ! 💪',4:'Jeudi : plus qu’un jour avant la date limite des exercices ⏳',5:'Vendredi ! Dernier jour pour rendre tes exercices 📝',6:'Bon week-end ! Un petit exercice, juste pour le plaisir ? 😉',0:'Bon dimanche ! 🌿 Un peu de repos, puis on révise ?'};
+const GR=[['g1',2600,['Bäh! 😝 (Beurk !)','Zunge raus! (Langue tirée !)','Na, du Schlingel? (Alors, petit coquin ?)']],['g2',2600,['Ich sehe doppelt! 👀 (Je vois double !)','Schau mal, ich schiele! (Regarde, je louche !)','Das ist lustig, oder? (C’est drôle, non ?)']],['diz',3400,['Hilfe, alles dreht sich! 😵‍💫 (Au secours, tout tourne !)','Mir ist schwindelig! (J’ai la tête qui tourne !)','Oje, ich sehe Sterne! ⭐ (Oh là là, je vois des étoiles !)']]];
+const tick=['Hihi, das kitzelt! 🤣 (Hihi, ça chatouille !)','Okay, okay, ich gebe auf! 😅 (Ça va, j’abandonne !)','Hör auf, ich lache gleich! 😂 (Arrête, je vais rire !)'];
+let seen=0,last=0,nm='';try{seen=+localStorage.getItem('ei_v')||0;last=+localStorage.getItem('ei_l')||0;nm=localStorage.getItem('ei_n')||''}catch(e){}
+const dd=last?Math.floor((Date.now()-last)/864e5):-1;
+const nmOf=v=>{const n=v.split('@')[0].split(/[._\-\s]/)[0].replace(/[^\p{L}]/gu,'').slice(0,14);return n.length>1?n[0].toUpperCase()+n.slice(1).toLowerCase():''};
+const fmt=t=>t.replace(/\{n\}/g,nm?' '+nm:'').replace(/\{c\}/g,nm?', '+nm:'');
+let busy=0,mx=innerWidth/2,my=innerHeight/2,ty,gt,gi=-1,ck=[],cl=0,zs=0,away=0,it,sl;
 const pp=[...eg.querySelectorAll('.pp')];
-function say(t,hold){bt.textContent=t;bt.style.animation='none';void bt.offsetWidth;bt.style.animation='';busy=Date.now()+(hold||0)}
+function say(t,hold){clearInterval(ty);t=fmt(t);sr.textContent=t;busy=Date.now()+(hold||0);
+if(rm){t1.textContent=t;t2.textContent='';return}
+const a=[...t];let i=0;t1.textContent='';t2.textContent=t;eg.classList.add('tk');
+ty=setInterval(()=>{i++;t1.textContent=a.slice(0,i).join('');t2.textContent=a.slice(i).join('');if(i>=a.length){clearInterval(ty);eg.classList.remove('tk')}},24)}
 function look(x,y){pp.forEach(p=>{const r=p.previousElementSibling.getBoundingClientRect(),dx=x-r.left-r.width/2,dy=y-r.top-r.height/2,d=Math.hypot(dx,dy)||1,m=Math.min(5.5,d/9);p.style.transform=`translate(${dx/d*m}px,${dy/d*m}px)`})}
 function onMail(){const r=em.getBoundingClientRect();look(r.left+24+Math.min(em.value.length*8,r.width-60),r.top+r.height/2)}
 addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;if(document.activeElement!==em&&!eg.classList.contains('pk'))look(mx,my)});
-em.addEventListener('input',onMail);
-em.addEventListener('focus',onMail);
-em.addEventListener('blur',()=>{look(mx,my);const n=em.value.split('@')[0].split(/[._\-]/)[0];if(n.length>1)say('Enchanté '+n[0].toUpperCase()+n.slice(1)+' ! 😊',4000)});
-pw.addEventListener('focus',()=>{eg.classList.add('hid');say(R(['Chut, je ferme les yeux 🙈','Je ne regarde pas, promis !','Ton secret reste entre toi et ton clavier 🤫']),5000)});
+em.addEventListener('input',onMail);em.addEventListener('focus',onMail);
+em.addEventListener('blur',()=>{look(mx,my);const n=nmOf(em.value);if(n){nm=n;say(R(['Enchanté{n} ! 😊','Salut{n} ! Ravi de te rencontrer 🤝','Hallo{c}! (Salut !) 👋']),4000)}else if(em.value.trim()&&!em.value.includes('@'))say('Hmm, il manque un @ dans ton e-mail 🤔',4000)});
+pw.addEventListener('focus',()=>{eg.classList.add('hid');say(R(['Chut, je ferme les yeux 🙈','Je ne regarde pas, promis !','Ton secret reste entre toi et ton clavier 🤫','Augen zu! (Les yeux fermés !) 🙈']),5000)});
 pw.addEventListener('blur',()=>{eg.classList.remove('hid','pk');look(mx,my)});
-document.querySelectorAll('input[name=ty]').forEach(r=>r.addEventListener('change',()=>say(r.value=='0'?R(['Espace enseignant : vos élèves vous attendent ! 🍎','Bienvenue dans l’espace enseignant !']):R(['Salut l’élève ! 🎒','Prêt à progresser en allemand ?']),5000)));
-$('#lf').addEventListener('submit',()=>{try{localStorage.setItem('ei_v',seen+1)}catch(e){}say(R(['Auf geht’s! (C’est parti !) 🚀','Viel Erfolg! (Bonne réussite !) 🎉']),2000);pw.type='password';eg.classList.remove('hid','pk','wv');eg.classList.add('joy');setTimeout(()=>eg.classList.remove('joy'),1100)});
-document.addEventListener('click',e=>{if(e.target.closest('[data-a=out]'))setTimeout(()=>{eg.classList.remove('hid');say(R(['À bientôt ! Reviens vite 👋','Déjà de retour ? Te revoilà ! 🥰']),5000)},50)});
-const GR=[['g1',2600,['Bäh! 😝 (Beurk !)','Zunge raus! (Langue tirée !)','Na, du Schlingel? (Alors, petit coquin ?)']],['g2',2600,['Ich sehe doppelt! 👀 (Je vois double !)','Schau mal, ich schiele! (Regarde, je louche !)','Das ist lustig, oder? (C’est drôle, non ?)']],['diz',3400,['Hilfe, alles dreht sich! 😵‍💫 (Au secours, tout tourne !)','Mir ist schwindelig! (J’ai la tête qui tourne !)','Oje, ich sehe Sterne! ⭐ (Oh là là, je vois des étoiles !)']]];
-let gi=-1,gt;
-eg.addEventListener('click',()=>{clearTimeout(gt);eg.classList.remove('g1','g2','diz');void eg.getBoundingClientRect();gi=(gi+1)%3;const g=GR[gi];eg.classList.add(g[0]);say(R(g[2]),g[1]+2000);gt=setTimeout(()=>eg.classList.remove(g[0]),g[1])});
-say(seen?R(back):R(hello[P]),3500);
-const DJ={2:'C’est mardi : cours à 18 h ce soir ! 🎓',5:'Vendredi ! Dernier jour pour rendre tes exercices 📝',0:'Bon dimanche ! 🌿',6:'Bon week-end ! Un petit exercice, juste pour le plaisir ? 😉'};
-setTimeout(()=>{if(!lg.hidden&&Date.now()>=busy)say(DJ[new Date().getDay()]||(seen?R(hello[P]):R(todo)))},8000);
-let it;const rst=()=>{clearTimeout(it);it=setTimeout(()=>{if(!lg.hidden&&Date.now()>=busy)say(R(todo))},45000)};
-['pointermove','keydown','pointerdown'].forEach(t=>addEventListener(t,rst));rst();
-eg.classList.add('wv');setTimeout(()=>eg.classList.remove('wv'),2400);
-const se=$('#se'),th=$('#th'),de=document.documentElement;let cl=0;
+pw.addEventListener('keydown',e=>{const c=e.getModifierState&&e.getModifierState('CapsLock');if(c&&!cl)say(R(['Attention : la touche Maj est verrouillée ! 🔒','Achtung! (Attention !) Majuscules verrouillées 🔒']),4000);cl=c});
 se.addEventListener('mousedown',e=>e.preventDefault());
-se.addEventListener('click',()=>{const v=pw.type=='password';pw.type=v?'text':'password';se.setAttribute('aria-pressed',v);se.setAttribute('aria-label',v?'Masquer le mot de passe':'Afficher le mot de passe');eg.classList.toggle('pk',v);if(v){pw.focus();eg.classList.add('hid');const r=pw.getBoundingClientRect();look(r.left+r.width/2,r.top+r.height/2);say(R(['Je ne regarde pas… enfin, presque 🙈','Promis, je ne lirai rien ! 🤭']),4000)}});
-pw.addEventListener('keydown',e=>{const c=e.getModifierState&&e.getModifierState('CapsLock');if(c&&!cl)say('Attention : la touche Maj est verrouillée ! 🔒',4000);cl=c});
+se.addEventListener('click',()=>{const v=pw.type=='password';pw.type=v?'text':'password';se.setAttribute('aria-pressed',v);se.setAttribute('aria-label',v?'Masquer le mot de passe':'Afficher le mot de passe');eg.classList.toggle('pk',v);if(v){pw.focus();eg.classList.add('hid');const r=pw.getBoundingClientRect();look(r.left+r.width/2,r.top+r.height/2);say(R(['Je ne regarde pas… enfin, presque 🙈','Promis, je ne lirai rien ! 🤭','Ich sehe nichts! (Je ne vois rien !) 🙈']),4000)}});
+document.querySelectorAll('input[name=ty]').forEach(r=>r.addEventListener('change',()=>say(r.value=='0'?R(['Espace enseignant : vos élèves vous attendent ! 🍎','Bienvenue dans l’espace enseignant !','Les élèves comptent sur vous ! 🍎']):R(['Salut l’élève ! 🎒','Prêt à progresser en allemand ?','Los geht’s! (C’est parti !) 🎒']),5000)));
+$('#lf').addEventListener('submit',()=>{const n=nmOf(em.value);if(n)nm=n;try{localStorage.setItem('ei_v',seen+1);localStorage.setItem('ei_l',Date.now());if(n)localStorage.setItem('ei_n',n)}catch(e){}
+say(R(['Auf geht’s! (C’est parti !) 🚀','Viel Erfolg{c}! (Bonne réussite !) 🎉','Bonne séance{n} ! 💪']),2000);pw.type='password';eg.classList.remove('hid','pk','wv');eg.classList.add('joy');setTimeout(()=>eg.classList.remove('joy'),1100)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-a=out]'))setTimeout(()=>{eg.classList.remove('hid','pk');say(R(['À bientôt{n} ! Reviens vite 👋','Auf Wiedersehen! (Au revoir !) 👋','Bis bald! (À bientôt !) 💛']),5000)},50)});
+eg.addEventListener('click',()=>{if(dg)return;const now=Date.now();ck=ck.filter(t=>now-t<5000);ck.push(now);clearTimeout(gt);eg.classList.remove('g1','g2','diz','lol');void eg.getBoundingClientRect();
+if(ck.length>=6){ck=[];eg.classList.add('lol');say(R(tick),3000);gt=setTimeout(()=>eg.classList.remove('lol'),1500);return}
+gi=(gi+1)%3;const g=GR[gi];eg.classList.add(g[0]);say(R(g[2]),g[1]+2000);gt=setTimeout(()=>eg.classList.remove(g[0]),g[1])});
 const dk=()=>de.dataset.theme?de.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches,ic=()=>{th.textContent=dk()?'☀️':'🌙'};
 try{const t=localStorage.getItem('ei_t');if(t)de.dataset.theme=t}catch(e){}
 ic();
 th.addEventListener('click',()=>{const n=dk()?'light':'dark';de.dataset.theme=n;try{localStorage.setItem('ei_t',n)}catch(e){}ic();say(n=='dark'?R(['Mode nuit ! 🌙 Je veille sur toi.','Gute Nacht! (Bonne nuit !) 🌙']):R(['Le soleil est de retour ! ☀️','Guten Morgen! (Bonjour !) ☀️']),4000)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)away=Date.now();else if(away&&Date.now()-away>30000&&!lg.hidden)say(R(['Te revoilà{n} ! Tu étais parti où ? 👀','Ah, enfin ! Je commençais à m’ennuyer 🥺','Willkommen zurück! (Bon retour !) 🥰']),4000)});
+const rst=()=>{clearTimeout(it);clearTimeout(sl);
+if(zs){zs=0;eg.classList.remove('zz');eg.classList.add('jp');setTimeout(()=>eg.classList.remove('jp'),400);say(R(['Hein ? Quoi ? Ah, te voilà ! 😴','Je ne dormais pas, je réfléchissais ! 🤭','Moi ? Endormi ? Jamais ! 😅']),3000)}
+it=setTimeout(()=>{if(!lg.hidden&&Date.now()>=busy)say(R(todo))},40000);
+sl=setTimeout(()=>{if(lg.hidden)return;zs=1;eg.classList.remove('hid','pk');eg.classList.add('zz');say('Zzz… 💤')},80000)};
+['pointermove','keydown','pointerdown'].forEach(t=>addEventListener(t,rst));rst();
+eg.classList.add('wv');setTimeout(()=>eg.classList.remove('wv'),2400);
+say(!seen?R(hello[P]):dd>=7?R(['Ça fait '+dd+' jours{n}… tu m’as manqué ! 🥹','Lange nicht gesehen! (Ça fait longtemps !) 🥹']):dd==0?'Déjà de retour aujourd’hui{n} ? Bravo pour la motivation ! 💪':R(back),3500);
+setTimeout(()=>{if(!lg.hidden&&Date.now()>=busy)say(DJ[new Date().getDay()]||(seen?R(hello[P]):R(todo)))},8000);
+const mas=$('.mas');let ox=0,oy=0,dr=null,dg=0,fl=0,lx=0,ly=0,ps=[],dz=0;
+const setO=()=>{mas.style.transform=`translate(${ox}px,${oy}px)`},zi=v=>{mas.style.zIndex=v},sm=(c,ms)=>{eg.classList.add(c);setTimeout(()=>eg.classList.remove(c),ms)};
+function dizzy(){clearTimeout(gt);eg.classList.remove('g1','g2','lol');eg.classList.add('diz');say(R(['Nicht so schnell! 😵‍💫 (Pas si vite !)','Mir wird ganz schwindelig! (La tête me tourne !)','Du machst mich schwindelig! (Tu me donnes le vertige !)']),4500);gt=setTimeout(()=>eg.classList.remove('diz'),3400)}
+addEventListener('pointermove',e=>{const n=performance.now(),d=lx||ly?Math.hypot(e.clientX-lx,e.clientY-ly):0;lx=e.clientX;ly=e.clientY;
+if(e.pointerType=='touch'||dr||fl||lg.hidden||n<dz)return;
+ps.push([n,d]);while(ps.length&&n-ps[0][0]>600)ps.shift();
+if(ps.reduce((a,x)=>a+x[1],0)>2600){ps=[];dz=n+9000;dizzy()}});
+eg.addEventListener('pointerdown',e=>{if(fl||e.button)return;dr={x:e.clientX,y:e.clientY,ox,oy,m:0};eg.setPointerCapture(e.pointerId)});
+eg.addEventListener('pointermove',e=>{if(!dr)return;const dx=e.clientX-dr.x,dy=e.clientY-dr.y;
+if(!dr.m){if(Math.hypot(dx,dy)<6)return;dr.m=1;dg=1;clearTimeout(gt);eg.classList.remove('g1','g2','diz','lol','zz','hid','pk');eg.classList.add('held');zi(50);say(R(['Aaah, lâche-moi ! 😱','Hilfe, ich fliege! (Au secours, je vole !)','Wohin gehen wir? (On va où ?) 🫣']),3000)}
+ox=dr.ox+dx;oy=dr.oy+dy;setO()});
+const up=()=>{if(!dr)return;const m=dr.m;dr=null;if(!m)return;setTimeout(()=>dg=0,0);drop()};
+eg.addEventListener('pointerup',up);eg.addEventListener('pointercancel',up);
+function drop(){eg.classList.remove('held');
+const w=$('.rp .w').getBoundingClientRect(),b=eg.getBoundingClientRect(),cx=b.left+b.width/2,cy=b.top+b.height/2;
+if(cx>=w.left&&cx<=w.right&&cy>=w.top&&cy<=w.bottom){zi('');sm('jp',400);say(R(['Ouf, atterrissage en douceur ! 😌','Hier ist es schön! (C’est joli ici !) 🌿','Je reste ici un moment, d’accord ? 🪺']),3500);return}
+if(rm){ox=oy=0;setO();zi('');say('Retour à ma place ! 🏠',3000);return}
+fall()}
+function fall(){fl=1;eg.classList.add('fall');say(R(['Aaaah ! Je tombe ! 😱','Hilfe, ich falle! (Au secours, je tombe !) 😱']),3000);
+let vy=0,nb=0,t0=performance.now();
+const st=t=>{const dt=Math.min(.03,(t-t0)/1e3);t0=t;vy+=2600*dt;
+const f=Math.max(0,innerHeight-8-eg.getBoundingClientRect().bottom),d=vy*dt;
+if(d>=f){oy+=f;vy=-vy*.38;nb++;if(vy>-260||nb>3){setO();eg.classList.remove('fall');eg.classList.add('diz');setTimeout(()=>{eg.classList.remove('diz');fly()},900);return}}else oy+=d;
+setO();requestAnimationFrame(st)};
+requestAnimationFrame(st)}
+function fly(){eg.classList.add('fly');const sx=ox,sy=oy,t0=performance.now();
+const st=t=>{const k=Math.min(1,(t-t0)/1100),e=k<.5?2*k*k:1-Math.pow(2-2*k,2)/2;ox=sx*(1-e);oy=sy*(1-e)-Math.sin(Math.PI*e)*70;setO();
+if(k<1)return requestAnimationFrame(st);
+ox=oy=0;setO();eg.classList.remove('fly');zi('');fl=0;sm('jp',400);say(R(['Ouf, de retour à ma place ! 🏠','Zuhause! (À la maison !) 🏠','Wieder da! (Me revoilà !) 🦅']),3500)};
+requestAnimationFrame(st)}
+document.addEventListener('click',e=>{if(e.target.closest('[data-a=out]')){ox=oy=0;setO();zi('')}});
 })();
 </script></body>
 </html>
